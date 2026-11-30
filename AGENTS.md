@@ -28,6 +28,7 @@ Zero-dependency TypeScript library that writes `.xlsx` files. An experimental en
 - `pnpm bench` runs the three benchmark suites in `bench/` (wide table, many sheets, string-heavy) on Node; `pnpm bench:all` also on Bun and Deno; `--base <dist>` times a second build in turns with the first. On every pull request the workflow builds `main` alongside and posts one comment with the changes, measured on the same runner. `pnpm bench:memory` prints peak memory per suite. The budgets live in `docs/adr/0021-performance-baseline-and-budgets.md`. Time and memory budgets only ratchet down. The bundle-size budget is a ceiling: only a feature that needs the bytes raises it, in its own pull request, and records in that ADR what the bytes buy.
 - Test at the lowest layer that fails; extend an existing case before adding one; a bug fix ships its failing test first.
 - Changing a golden fixture means regenerating it from its input, opening it in the four applications, and updating the compatibility log in the same change.
+- Green checks are not the end. `docs/agents/review.md` lists the kinds of defect that passed every check here; look for each in your own change before review. `CONTRIBUTING.md` says how a pull request is reviewed and merged.
 
 ## Agent skills
 
