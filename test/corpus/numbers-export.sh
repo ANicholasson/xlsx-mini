@@ -22,6 +22,11 @@ shift
 failed=0
 for file in "$@"; do
   name=$(basename "$file" .xlsx)
+  if [ ! -r "$file" ]; then
+    echo "$name.xlsx: not found"
+    failed=1
+    continue
+  fi
   rm -f "$out/$name.xlsx"
   open -g -a Numbers "$file"
 

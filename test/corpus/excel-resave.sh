@@ -24,7 +24,11 @@ mkdir -p "$out"
 failed=0
 for file in "$@"; do
   name=$(basename "$file")
-  cp "$file" "$out/$name"
+  if ! cp "$file" "$out/$name"; then
+    echo "$name: not copied"
+    failed=1
+    continue
+  fi
   before=$(shasum "$out/$name")
   open -g -a "Microsoft Excel" "$out/$name"
 
