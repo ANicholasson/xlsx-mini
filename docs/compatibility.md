@@ -263,8 +263,8 @@ In the places it escapes, the writer writes a carriage return as the character r
 
 | Application      | Version  | Platform | Files                                  | How it was written                                                                                             | Date                      |
 | ---------------- | -------- | -------- | -------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------- |
-| Microsoft Excel  | 16.115   | macOS    | the 21 fixtures and `type-matrix.xlsx` | Opened from the shell and saved in place through AppleScript                                                   | 2026-11-17 and 2026-11-25 |
-| Apple Numbers    | 14.4     | macOS    | the 21 fixtures and `type-matrix.xlsx` | Opened from the shell and exported as Excel through AppleScript                                                | 2026-11-17 and 2026-11-25 |
+| Microsoft Excel  | 16.115   | macOS    | the 21 fixtures and `type-matrix.xlsx` | `test/corpus/excel-resave.sh`: opened from the shell and saved in place through AppleScript                    | 2026-11-17 and 2026-11-25 |
+| Apple Numbers    | 14.4     | macOS    | the 21 fixtures and `type-matrix.xlsx` | `test/corpus/numbers-export.sh`: opened from the shell and exported as Excel through AppleScript               | 2026-11-17 and 2026-11-25 |
 | LibreOffice Calc | 26.8.3.1 | macOS    | the 21 fixtures and `type-matrix.xlsx` | `soffice --headless --convert-to "xlsx:Calc MS Excel 2007 XML"`                                                | 2026-11-17 and 2026-11-25 |
 | Google Sheets    | web      | browser  | the 21 fixtures                        | Uploaded to Google Drive with the conversion to the Google Sheets format turned on, then downloaded as `.xlsx` | 2026-11-24                |
 
